@@ -13,6 +13,7 @@ Download the msi installer...
 
 
 Install the application...
+
 ![04InstallStep](https://user-images.githubusercontent.com/5858086/231442170-8dafe946-4c19-4daa-9126-41170e4e4a6d.png)
 
 ![05InstallStep](https://user-images.githubusercontent.com/5858086/231442188-178491bd-79d8-41be-91db-30da26eb4a81.png)
