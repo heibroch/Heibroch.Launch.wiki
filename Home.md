@@ -11,10 +11,14 @@ Go to the releases...
 Download the msi installer...
 ![03InstallerFileDownload](https://user-images.githubusercontent.com/5858086/231442149-6c273aae-aeaa-484d-979f-a22fc07278b9.png)
 
+
 Install the application...
 ![04InstallStep](https://user-images.githubusercontent.com/5858086/231442170-8dafe946-4c19-4daa-9126-41170e4e4a6d.png)
+
 ![05InstallStep](https://user-images.githubusercontent.com/5858086/231442188-178491bd-79d8-41be-91db-30da26eb4a81.png)
+
 ![06InstallStep](https://user-images.githubusercontent.com/5858086/231442200-a9bafc23-2fbb-4442-a238-d0a0abb2f203.png)
+
 ![07InstallStep](https://user-images.githubusercontent.com/5858086/231442214-f67b2020-7d5c-454a-86af-cfd1e4637c1d.png)
 
 Reboot or go to the application location (haven't set it up to launch automatically after install yet)...
